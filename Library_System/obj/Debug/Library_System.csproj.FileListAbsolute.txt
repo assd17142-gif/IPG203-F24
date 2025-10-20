@@ -1,0 +1,23 @@
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe.config
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.pdb
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.AssemblyReference.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.CoreCompileInputs.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\Lana_301799  _IPG201\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.pdb
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.AssemblyReference.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.exe.config
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.CoreCompileInputs.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.pdb
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe.config
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الملفات\ملفات IPG203\01\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.pdb
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe.config
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\bin\Debug\Library_System.pdb
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.AssemblyReference.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.exe.config
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.csproj.CoreCompileInputs.cache
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.exe
+C:\Users\SAMSUNG\Desktop\الوظايف\الطلاب\سهيل\IPG203\نظام إدارة المكتبة _ IPG203\Library_System\obj\Debug\Library_System.pdb
